@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "collected_at": "2026-12-14T10:35:19.415514",
+  "oil_price": {
+    "source": "오피넷",
+    "collected_at": "2026-12-14T10:35:19.415523",
+    "gasoline_national": 1853.42,
+    "gasoline_source": "GlobalPetrolPrices",
+    "wti_usd": 78.3,
+    "brent_usd": 84.27,
+    "dubai_usd": 83.01,
+    "dubai_source": "오피넷",
+    "rbob_usd_gal": 2.3726
+  },
+  "exchange_rate": {
+    "source": "frankfurter.app",
+    "collected_at": "2026-12-14T10:35:24.564204",
+    "USD_KRW": 1325.5,
+    "EUR_KRW": 1434.2,
+    "date": "2026-12-11"
+  },
+  "cpi": {
+    "source": "통계청(fallback)",
+    "collected_at": "2026-12-14T10:35:25.220697",
+    "cpi_yoy_pct": 2.1,
+    "note": "전년동월비 +2.1% (통계청 2026.04 공표, 자동수집 실패 시 적용)",
+    "period_current": "202611"
+  },
+  "gas_price": {
+    "source": "한국가스공사",
+    "collected_at": "2026-12-14T10:35:26.981345"
+  },
+  "gyeonggi_policy": []
+}
