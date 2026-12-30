@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-30",
+  "error": "401 invalid x-api-key (request_id: req_011CiXBdi7r6ARdmS1ouvgZf, path: /v1/messages, type: authentication_error)",
+  "generated_at": "2026-12-30T03:16:04.021686",
+  "articles_analyzed": 60
+}
